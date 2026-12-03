@@ -22,6 +22,7 @@ Interested in implementing technology, making life interesting and fun. I'm curr
 
 | Project       | Event/Location                             | Description                                                   |
 |---------------|--------------------------------------------|---------------------------------------------------------------|
+| [PSION](https://www.osti.gov/biblio/3923568) | IDAHO NATIONAL LABORATORY "26 | Desktop Application for Physical Security Investments Optimization for Nuclear Reactors [Research Poster](https://www.osti.gov/servlets/purl/17428239) |
 | [LifeLine](https://hackaday.io/project/206738-ewna-hackathon-team-8) | EMBEDDED WORLDS NORTH AMERICA "26 | **1st place hackathon winning product.** A smart home device that integrates with everyday life, capturing life threatening emergencies through sound. Built for elders away from relatives, giving both peace of mind. |
 | [Carpool Native](https://github.com/jdsantelicesl/carpoolNative)  | STARTUP              | An eco-friendly, cost-effictive and safe solution for commuting college students to share rides and make new friends. |
 | [SmartBin](https://github.com/jdsantelicesl/SmartBin/tree/main)            | CALHACKS 11.0  SAN FRANCISCO "24  | SmartBin segregates recyclables, landfill and compost with a trained Computer Vision model. Using RaspberryPi 4B, Arduino Uno with Servos, and Yolov11n Object Detection model trained on 5000+ trash images. [Video Demo](https://www.youtube.com/watch?v=DUQ2zHv1NQs) |
