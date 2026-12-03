@@ -9,16 +9,13 @@ Interested in implementing technology, making life interesting and fun. I'm curr
 * ✉️  Contact me at [Edwardchhun3@gmail.com](mailto:Edwardchhun3@gmail.com)
 * 🧠 I'm doing Full-Stack Development on Mobile/Web Apps with ML/AI
 * 🤝 I'm open to collaborating on interesting projects of any size
-* ⚡ I enjoy hackathons, powerlifting, tennis, ping-pong, badminton, and Korean BBQ
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=edwardchhun&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=edwardchhun&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+* ⚡ I enjoy hackathons, powerlifting, brazillian jiu-jitsu, ping-pong, badminton, and Korean BBQ
 
 <img src="https://raw.githubusercontent.com/edwardchhun/edwardchhun/output/snake.svg" alt="Snake animation" />
 
 ## Projects
+
+These projects are the ones I'm most proud of and have poured my passion into. Please give some time to check them out :)
 
 | Project       | Event/Location                             | Description                                                   |
 |---------------|--------------------------------------------|---------------------------------------------------------------|
